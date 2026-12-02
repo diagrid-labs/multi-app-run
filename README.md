@@ -1,3 +1,6 @@
+> **Archived.** This repo is no longer maintained.
+> See [Multi-App Run](https://docs.dapr.io/developing-applications/local-development/multi-app-dapr-run/) in the Dapr docs.
+
 # Dapr Multi-App Run
 
 This is a sample project to demonstrate how to run multiple Dapr apps with a single `dapr run` command.
